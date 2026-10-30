@@ -65,6 +65,14 @@ ral:
   category: Robotics
   edition : SCI
 
+ras:
+  name    : Robotics and Autonomous Systems
+  IF      : 6.0
+  quartile: Q1
+  jifrank : 19/88
+  category: Automation & Control Systems
+  edition : SCI
+
 sl:
   name    : IEEE Sensors Letters
   IF      : 2.4
