@@ -1,7 +1,7 @@
 ---
 title: "Reduced-complexity active disturbance rejection controller for quadrotor-slung-load transportation"
 collection: publications
-permalink: /publication/2023_Yu_TSMCS
+permalink: /publication/14_Yu_TSMCS
 year: 2023
 venue: smca
 publisher: ieee

@@ -1,7 +1,7 @@
 ---
 title: "High performance quadrotor slung load transportation with damped oscillations"
 collection: publications
-permalink: /publication/2022_Reis_IJRNC
+permalink: /publication/10_Reis_IJRNC
 year: 2022
 venue: ijrnc
 publisher: wiley

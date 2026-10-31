@@ -1,7 +1,7 @@
 ---
 title: "Experimental validation of a robust prescribed performance nonlinear controller for an unmanned aerial vehicle with unknown mass"
 collection: publications
-permalink: /publication/2023_Kong_TMECH
+permalink: /publication/17_Kong_TMECH
 year: 2024
 venue: tmech
 publisher: ieee

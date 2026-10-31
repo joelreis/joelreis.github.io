@@ -1,7 +1,7 @@
 ---
 title: "Design and experimental validation of a nonlinear controller for underactuated surface vessels"
 collection: publications
-permalink: /publication/2020_Xie_NODY
+permalink: /publication/7_Xie_NODY
 year: 2020
 venue: nody
 publisher: springer

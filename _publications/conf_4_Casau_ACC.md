@@ -1,7 +1,7 @@
 ---
 title: "Event-triggered trajectory tracking control of an underactuated autonomous surface vessel"
 collection: confererences
-permalink: /publication/2022_Casau_ACC
+permalink: /publication/conf_4_Casau_ACC
 year: 2022
 venue: acc
 publisher: ieee

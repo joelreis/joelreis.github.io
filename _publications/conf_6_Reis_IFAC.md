@@ -1,7 +1,7 @@
 ---
 title: "Bottom-following control of AUVs using multibeam forward-looking sonar"
 collection: confererences
-permalink: /publication/2026_Reis_IFAC
+permalink: /publication/conf_6_Reis_IFAC
 year: 2026
 venue: ifac
 publisher: elsevier

@@ -1,7 +1,7 @@
 ---
 title: "Calibration of high-grade inertial measurement units using a rate table"
 collection: publications
-permalink: /publication/2019_Reis_SL
+permalink: /publication/4_Reis_SL
 year: 2019
 venue: sl
 publisher: ieee

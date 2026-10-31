@@ -1,7 +1,7 @@
 ---
 title: "Koopman-based discrete-time controller design for nonlinear flexible spacecraft dynamics"
 collection: publications
-permalink: /publication/2026_Khodaverdian_TAES
+permalink: /publication/27_Khodaverdian_TAES
 year: 2026
 venue: taes
 publisher: ieee

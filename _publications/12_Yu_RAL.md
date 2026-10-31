@@ -1,7 +1,7 @@
 ---
 title: "Quadrotor neural network adaptive control: Design and experimental validation"
 collection: publications
-permalink: /publication/2023_Yu_RAL
+permalink: /publication/12_Yu_RAL
 year: 2023
 venue: ral
 publisher: ieee

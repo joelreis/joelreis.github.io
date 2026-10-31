@@ -1,7 +1,7 @@
 ---
 title: "Earth velocity and rigid-body attitude estimation on SO(3) using biased measurements"
 collection: publications
-permalink: /publication/2022_Reis_TMECH
+permalink: /publication/9_Reis_TMECH
 year: 2022
 venue: tmech
 publisher: ieee

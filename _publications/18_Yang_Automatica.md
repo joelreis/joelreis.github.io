@@ -1,7 +1,7 @@
 ---
 title: "Robust nonlinear 3D control of an inverted pendulum balanced on a quadrotor"
 collection: publications
-permalink: /publication/2024_Yang_Automatica
+permalink: /publication/18_Yang_Automatica
 year: 2024
 venue: automatica
 publisher: elsevier

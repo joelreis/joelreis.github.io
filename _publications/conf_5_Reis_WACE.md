@@ -1,7 +1,7 @@
 ---
 title: "Kalman filter as observer and smoother for rigid-body motion control applications"
 collection: confererences
-permalink: /publication/2024_Reis_WACE
+permalink: /publication/conf_5_Reis_WACE
 year: 2024
 venue: wace
 publisher: elsevier

@@ -1,7 +1,7 @@
 ---
 title: "Event-triggered neural network adaptive hybrid attitude control"
 collection: publications
-permalink: /publication/2026_Silvestre_NAHS
+permalink: /publication/31_Silvestre_NAHS
 year: 2027
 venue: nahs
 publisher: elsevier

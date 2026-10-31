@@ -1,7 +1,7 @@
 ---
 title: "On the asymptotic stability of 2-D linear inhomogeneous systems"
 collection: publications
-permalink: /publication/2025_Ju_TAC
+permalink: /publication/21_Ju_TAC
 year: 2025
 venue: tac
 publisher: ieee

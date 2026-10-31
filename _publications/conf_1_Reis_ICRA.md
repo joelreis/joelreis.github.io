@@ -1,7 +1,7 @@
 ---
 title: "Filter design for localization aided by direction and Doppler measurements"
 collection: confererences
-permalink: /publication/2014_Reis_ICRA
+permalink: /publication/conf_1_Reis_ICRA
 year: 2014
 venue: icra
 publisher: ieee

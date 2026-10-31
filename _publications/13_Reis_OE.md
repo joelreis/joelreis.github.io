@@ -1,7 +1,7 @@
 ---
 title: "Discrete-time Kalman filter for heave motion estimation"
 collection: publications
-permalink: /publication/2023_Reis_OE
+permalink: /publication/13_Reis_OE
 year: 2023
 venue: oe
 publisher: elsevier

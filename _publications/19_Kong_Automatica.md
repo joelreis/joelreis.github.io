@@ -1,7 +1,7 @@
 ---
 title: "On dynamic performance control for a quadrotor-slung-load system with unknown load mass"
 collection: publications
-permalink: /publication/2024_Kong_Automatica
+permalink: /publication/19_Kong_Automatica
 year: 2024
 venue: automatica
 publisher: elsevier

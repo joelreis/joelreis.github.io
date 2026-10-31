@@ -1,7 +1,7 @@
 ---
 title: "Event-triggered prescribed-time tracking control for UAVs using polynomial error trajectories"
 collection: publications
-permalink: /publication/2025_Kong_TASE
+permalink: /publication/22_Kong_TASE
 year: 2025
 venue: tase
 publisher: ieee

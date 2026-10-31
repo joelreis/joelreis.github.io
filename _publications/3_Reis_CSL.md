@@ -1,7 +1,7 @@
 ---
 title: "Nonlinear observer on SO(3) for attitude estimation on rotating earth using single vector measurements"
 collection: publications
-permalink: /publication/2019_Reis_CSL
+permalink: /publication/3_Reis_CSL
 year: 2019
 venue: csl
 publisher: ieee

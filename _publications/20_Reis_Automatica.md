@@ -1,7 +1,7 @@
 ---
 title: "Kinematics-informed neural network control on SO(3)"
 collection: publications
-permalink: /publication/2025_Reis_Automatica
+permalink: /publication/20_Reis_Automatica
 year: 2025
 venue: automatica
 publisher: elsevier

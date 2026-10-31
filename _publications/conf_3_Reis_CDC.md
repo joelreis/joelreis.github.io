@@ -1,7 +1,7 @@
 ---
 title: "Attitude observers aided by implicit measurements of the Earth angular velocity"
 collection: confererences
-permalink: /publication/2020_Reis_CDC
+permalink: /publication/conf_3_Reis_CDC
 year: 2020
 venue: cdc
 publisher: ieee

@@ -1,7 +1,7 @@
 ---
 title: "Output feedback control of an underactuated flying inverted pendulum"
 collection: publications
-permalink: /publication/2025_Yang_CEP
+permalink: /publication/23_Yang_CEP
 year: 2025
 venue: cep
 publisher: elsevier

@@ -1,7 +1,7 @@
 ---
 title: "Comprehensive nonlinear control strategy for VTOL-UAVs with windowed output constraints"
 collection: publications
-permalink: /publication/2023_Kong_TCST
+permalink: /publication/16_Kong_TCST
 year: 2023
 venue: tcst
 publisher: ieee

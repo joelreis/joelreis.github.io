@@ -1,7 +1,7 @@
 ---
 title: "Bottom-following control of AUVs using multibeam forward-looking sonar"
 collection: publications
-permalink: /publication/2026_Reis_CEP
+permalink: /publication/26_Reis_CEP
 year: 2026
 venue: cep
 publisher: elsevier

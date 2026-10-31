@@ -1,7 +1,7 @@
 ---
 title: "Kalman filter cascade for attitude estimation on rotating earth"
 collection: publications
-permalink: /publication/2020_Reis_TMECH
+permalink: /publication/6_Reis_TMECH
 year: 2020
 venue: tmech
 publisher: ieee

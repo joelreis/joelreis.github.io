@@ -1,7 +1,7 @@
 ---
 title: "Nonlinear attitude observer on SO(3) based on single body-vector measurements"
 collection: confererences
-permalink: /publication/2018_Reis_CCTA
+permalink: /publication/conf_2_Reis_CCTA
 year: 2018
 venue: ccta
 publisher: ieee

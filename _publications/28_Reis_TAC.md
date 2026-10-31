@@ -1,7 +1,7 @@
 ---
 title: "Attitude estimation on SO(3) under biased, scaled, and misaligned rate gyro measurements"
 collection: publications
-permalink: /publication/2026_Reis_TAC
+permalink: /publication/28_Reis_TAC
 year: 2026
 venue: tac
 publisher: ieee

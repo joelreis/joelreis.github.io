@@ -1,7 +1,7 @@
 ---
 title: "Hybrid triggering adaptive prescribed performance control of underactuated UAVs"
 collection: publications
-permalink: /publication/2025_Kong_TIE
+permalink: /publication/25_Kong_TIE
 year: 2026
 venue: tie
 publisher: ieee

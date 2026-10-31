@@ -1,7 +1,7 @@
 ---
 title: "Attitude estimation using high-grade gyroscopes"
 collection: publications
-permalink: /publication/2019_Reis_CEP
+permalink: /publication/5_Reis_CEP
 year: 2019
 venue: cep
 publisher: elsevier

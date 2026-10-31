@@ -1,7 +1,7 @@
 ---
 title: "QuadRocket: an aerial robotic testbed for adaptive thrust-vector control of rocket-like vehicles"
 collection: publications
-permalink: /publication/2026_Santos_TAES
+permalink: /publication/30_Santos_TAES
 year: 2026
 venue: taes
 publisher: ieee

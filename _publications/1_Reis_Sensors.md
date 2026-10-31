@@ -1,7 +1,7 @@
 ---
 title: "Design and experimental validation of a USBL underwater acoustic positioning system"
 collection: publications
-permalink: /publication/2016_Reis_Sensors
+permalink: /publication/1_Reis_Sensors
 year: 2016
 venue: sensors
 publisher: mdpi

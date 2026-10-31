@@ -1,7 +1,7 @@
 ---
 title: "Geometric reduced-attitude tracking under a time-varying conic constraint via smooth reference-shaping"
 collection: publications
-permalink: /publication/2026_Santos_CSL
+permalink: /publication/29_Santos_CSL
 year: 2026
 venue: csl
 publisher: ieee

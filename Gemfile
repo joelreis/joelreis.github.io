@@ -36,7 +36,7 @@ gem "webrick", "~> 1.7"
 
 
 gem "csv", "~> 3.3"
-
+gem "json", "< 3.0"
 gem "logger", "~> 1.7"
 
 gem "bigdecimal", "~> 4.1"

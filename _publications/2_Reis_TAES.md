@@ -1,7 +1,7 @@
 ---
 title: "Source localization based on acoustic single direction measurements"
 collection: publications
-permalink: /publication/2018_Reis_TAES
+permalink: /publication/2_Reis_TAES
 year: 2018
 venue: taes
 publisher: ieee

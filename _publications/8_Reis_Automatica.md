@@ -1,7 +1,7 @@
 ---
 title: "Attitude, body-fixed Earth rotation rate, and sensor bias estimation using single observations of direction of gravitational field"
 collection: publications
-permalink: /publication/2021_Reis_Automatica
+permalink: /publication/8_Reis_Automatica
 year: 2021
 venue: automatica
 publisher: elsevier

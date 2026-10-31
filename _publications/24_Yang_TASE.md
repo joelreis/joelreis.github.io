@@ -1,7 +1,7 @@
 ---
 title: "Trajectory generation and extended high-gain observer-based output feedback control for an underactuated flying inverted pendulum"
 collection: publications
-permalink: /publication/2025_Yang_TASE
+permalink: /publication/24_Yang_TASE
 year: 2026
 venue: tase
 publisher: ieee

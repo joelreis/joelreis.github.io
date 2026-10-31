@@ -1,7 +1,7 @@
 ---
 title: "Nonlinear backstepping controller for an underactuated ASV with model parametric uncertainty: Design and experimental validation"
 collection: publications
-permalink: /publication/2023_Reis_TIV
+permalink: /publication/11_Reis_TIV
 year: 2023
 venue: tiv
 publisher: ieee

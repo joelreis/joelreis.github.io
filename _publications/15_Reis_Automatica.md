@@ -1,7 +1,7 @@
 ---
 title: "Kalman-based velocity-free trajectory tracking control of an underactuated aerial vehicle with unknown system dynamics"
 collection: publications
-permalink: /publication/2023_Reis_Automatica
+permalink: /publication/15_Reis_Automatica
 year: 2023
 venue: automatica
 publisher: elsevier
