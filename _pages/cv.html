@@ -8,6 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
+{% assign my_sorted_list = site.publications | sort:"number" %}
 
 <style>
 .container {
@@ -210,7 +211,7 @@ and underwater vehicles</li>
   <div>
     <h2>in Journals</h2>
   </div>
-  {% for post in site.publications reversed %}
+  {% for post in my_sorted_list reversed %}
     {% if post.type == 'journal' %}
       {% include archive-single-cv.html %}
     {% endif %}
@@ -218,7 +219,7 @@ and underwater vehicles</li>
   <div>
     <h2>in Conferences</h2>
   </div>
-  {% for post in site.publications reversed %}
+  {% for post in my_sorted_list reversed %}
     {% if post.type == 'conference' %}
       {% include archive-single-cv.html %}
     {% endif %}
