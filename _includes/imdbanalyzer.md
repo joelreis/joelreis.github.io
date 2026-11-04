@@ -19,7 +19,7 @@ ratings  =  pd.read_csv("ratings.csv")
 print("Last updated:" + str(date.today()))
 ```
 
-    Last updated:2025-11-07
+    Last updated:2026-11-04
     
 
 Parsing data.
@@ -74,7 +74,7 @@ plt.show()
 
 
     
-![png](../images/imdbanalyzer_files/imdbanalyzer_6_0.png)
+![png](images/imdbanalyzer_files/output_6_0.png)
     
 
 
@@ -147,26 +147,26 @@ print(genres_dataframe_less_watched.to_string(index=False))
 
 
     
-![png](../images/imdbanalyzer_files/imdbanalyzer_8_0.png)
+![png](images/imdbanalyzer_files/output_8_0.png)
     
 
 
           Genre  Movies watched
-         Sci-Fi             417
-        Romance             307
-        Fantasy             290
-         Horror             282
-         Family             182
-      Biography             134
-      Animation             122
-            War              85
-        History              82
-        Western              37
-          Sport              36
-    Documentary              34
-          Music              31
-        Musical              29
-      Film-Noir              15
+         Sci-Fi             430
+        Romance             313
+        Fantasy             300
+         Horror             295
+         Family             190
+      Biography             139
+      Animation             125
+        History              88
+            War              86
+        Western              38
+          Sport              37
+    Documentary              36
+          Music              32
+        Musical              28
+      Film-Noir              14
       Talk-Show               1
     
 
@@ -209,7 +209,7 @@ plt.show()
 
 
     
-![png](../images/imdbanalyzer_files/imdbanalyzer_10_0.png)
+![png](images/imdbanalyzer_files/output_10_0.png)
     
 
 
@@ -235,7 +235,7 @@ plt.show()
 
 
     
-![png](../images/imdbanalyzer_files/imdbanalyzer_12_0.png)
+![png](images/imdbanalyzer_files/output_12_0.png)
     
 
 
@@ -270,7 +270,7 @@ ax.grid(axis='x')
 
 
     
-![png](../images/imdbanalyzer_files/imdbanalyzer_14_0.png)
+![png](images/imdbanalyzer_files/output_14_0.png)
     
 
 
@@ -313,6 +313,6 @@ plt.show()
 
 
     
-![png](../images/imdbanalyzer_files/imdbanalyzer_16_0.png)
+![png](images/imdbanalyzer_files/output_16_0.png)
     
 
