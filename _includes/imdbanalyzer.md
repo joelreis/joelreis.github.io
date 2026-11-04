@@ -74,7 +74,7 @@ plt.show()
 
 
     
-![png](images/imdbanalyzer_files/output_6_0.png)
+![png](../images/imdbanalyzer_files/output_6_0.png)
     
 
 
@@ -147,7 +147,7 @@ print(genres_dataframe_less_watched.to_string(index=False))
 
 
     
-![png](images/imdbanalyzer_files/output_8_0.png)
+![png](../images/imdbanalyzer_files/output_8_0.png)
     
 
 
@@ -209,7 +209,7 @@ plt.show()
 
 
     
-![png](images/imdbanalyzer_files/output_10_0.png)
+![png](../images/imdbanalyzer_files/output_10_0.png)
     
 
 
@@ -235,7 +235,7 @@ plt.show()
 
 
     
-![png](images/imdbanalyzer_files/output_12_0.png)
+![png](../images/imdbanalyzer_files/output_12_0.png)
     
 
 
@@ -270,7 +270,7 @@ ax.grid(axis='x')
 
 
     
-![png](images/imdbanalyzer_files/output_14_0.png)
+![png](../images/imdbanalyzer_files/output_14_0.png)
     
 
 
@@ -313,6 +313,6 @@ plt.show()
 
 
     
-![png](images/imdbanalyzer_files/output_16_0.png)
+![png](../images/imdbanalyzer_files/output_16_0.png)
     
 
